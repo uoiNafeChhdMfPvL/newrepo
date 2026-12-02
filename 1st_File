@@ -5,3 +5,8 @@ city = input('Enter your City name: ')
 birth = 2026 - age
 
 print(f'Your name is {firstName} {lastName}. You were born in the year {birth}. Your city is {city}.')
+
+#additions made by Max
+job = input('Enter your job title: ')
+company = input('Enter the name of the company that you work at: ')
+print(f'You are a {job} at {company} in {city}.')
